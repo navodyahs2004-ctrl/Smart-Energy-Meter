@@ -32,6 +32,7 @@ This project is a portable ESP32-based Smart Energy Meter and Smart Plug system.
 * `Flutter_App/` - Flutter mobile application
 * `Documentation/` - PDF guide and notes
 * `Images/` - Product images and screenshots
+* `3Ddesign/` - STL files of enclosure
 
 ## Safety Note
 
