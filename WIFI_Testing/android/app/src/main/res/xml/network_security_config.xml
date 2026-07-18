@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      The ESP32 local server uses HTTP on a private LAN address.
+      Keep this broad rule only for the learning/prototype app.
+    -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
